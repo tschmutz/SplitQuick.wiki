@@ -8,15 +8,15 @@ Component Hierarchy
 * SessionFormContainer 
    * Session Form
 
-* BillsIndexContainer
-   * BillsIndex
-      * BillItem 
+* ExpensesIndexContainer
+   * ExpenseIndex
+      * ExpenseItem 
 
-* BillShowContainer 
-   * BillShow 
+* ExpensesShowContainer 
+   * ExpenseShow 
 
-* BillFormContainer 
-   * BillForm 
+* ExpenseFormContainer 
+   * ExpenseForm 
 
 * FriendSearchContainer 
    * FriendSearchIndex
