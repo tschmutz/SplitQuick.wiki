@@ -15,8 +15,8 @@ Component Hierarchy
 * ExpensesShowContainer 
    * ExpenseShow 
 
-* ExpenseFormContainer 
-   * ExpenseForm 
+* BillFormContainer 
+   * BillForm 
 
 * FriendSearchContainer 
    * FriendSearchIndex
