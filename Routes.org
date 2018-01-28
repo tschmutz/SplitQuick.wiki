@@ -1,0 +1,43 @@
+* *Routes*
+
+** HTML
+ * =GET /= =StaticPagesController#root=
+
+** API Endpoints
+
+*** =users=
+ * =GET /api/users= Gets 
+ * =POST /api/users= Creates a new user 
+
+*** =session=
+ * =POST /api/session= Logs a user in
+ * =DELETE /api/session= Logs a user out
+
+*** =bills=
+ * =GET /api/bills= Returns the bills that match params
+ * =GET /api/bills/:id= Returns the appropriate bill
+ * =POST /api/bills= Creates a new bill 
+ * =PATCH /api/bills/:id= Edits a bill
+ * =DELETE /api/bills/:id= Deletes a bill 
+
+*** =comments= 
+ * =GET /api/comments= Returns the comments that match params
+ * =POST /api/comments= Creates a new comment 
+ * =DELETE /api/comments/:id= Deletes a specific comment
+
+*** =friends=
+ * =GET /api/friends= Returns a list of friends
+ * =GET /api/friends/:id= Returns specified friend 
+ * =POST /api/friends/:id= Creates a new friend 
+ * =DELETE /api/friends/:id= Deletes a friend
+
+
+** frontend routes
+
+ * =/login=
+ * =/signup=
+ * =/bills= List of current user bills 
+ * =/users/:userId= User profile 
+ * =/bills/new= Create new bill
+ * =/bills/:billId= Shows bill 
+ * =/bills/:billId/edit= Edits bill
