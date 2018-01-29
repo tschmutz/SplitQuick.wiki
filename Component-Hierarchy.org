@@ -1,0 +1,47 @@
+* React Component Hierarchy
+
+** Functional Component Hierarchy
+- =Root=
+  - =App=
+     - =navBar=
+     - =Main Page=
+     - =Footer=
+
+** NavBar
+  - =NavBar=
+   - Components
+     - =SessionFormContainer= 
+        - =SessionForm=
+** Bills
+  - =BillsIndexContainer= + =BillsIndex=
+      - Routes: =/#/dashboard=
+      - State: =bills=
+      - Components
+        - =BillsItem=
+
+  - =BillShowContainer= + =BillShow=
+     - Route =/#/bills/:billid=
+     - State =bills[:id]=
+
+  - =BillFormContainer= + =BillForm=
+     - Route: =/#/bills/new=
+     - State: =errors.billForm=
+
+** Friends
+  - =FriendsContainer= + =FriendsIndex=
+     - Route: =/#/dashboard=
+     - State: =users[:id]= 
+     - Component
+       - =FriendIndexItem=
+
+** Transaction History   
+  - =TransactionHistoryContainer= + =TransactionIndex=
+    - Route: =/#/history=
+    - State: =bills[:id]=
+    - Component
+      - =TransactionIndexItem=
+
+** Session
+   - =sessionFormContainer= + =sessionForm=
+     - Route: =/#/signin= =/#/signup=
+     - State: =errors.session=
