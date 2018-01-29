@@ -3,24 +3,24 @@
 
 # Features 
 
-### 1. New account creation, login, and guest/demo login
+### 1. New account creation, login, and guest/demo login (2 days)
 
-### 2. A production README 
+### 2. A production README (0.5 days)
 
-### 3. Hosting on Heroku 
+### 3. Hosting on Heroku (0.5 days)
 
-### 4. Friending 
+### 4. Friending (2 days)
   * Allows users to friend other users
   * Shows a list of all of the users friends
 
-### 5. Bills 
+### 5. Bills (2 days
   * Allows the creation of new bills 
   * Allows user to add friends to bill
   * Shows all of the users bills 
 
-### 6. Transaction History 
+### 6. Transaction History (2 days
   * Shows all the users past bills 
 
-### 7. Comments 
+### 7. Comments (1 day)
   * Allows user to comment on bills 
   * Shows all user comments on each bill
