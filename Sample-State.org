@@ -1,0 +1,90 @@
+#+BEGIN_EXAMPLE 
+
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "John123",
+        friends: [4, 6, 9, 34, 45],
+        bills: [20, 34, 43, 53, 76]
+      },
+      4: {
+        id: 4,
+        username: "Ijui",
+        friends: [1, 6, 45],
+        bills: [25, 34, 56],
+      },
+      45: {
+        id: 45,
+        username: "CashMoney",
+        friends: [1, 25, 46],
+        bills: [13, 14, 15, 16, 17]
+      }
+    },
+    bills: {
+      34: {
+        id: 34,
+        title: "Rent",
+        description: "Rent for our apartment, John pays extra for parking",
+        creator_id: 1,
+        users_id: [1, 4]
+        comments: [2, 6, 8]
+      },
+      14: {
+        id: 14,
+        title: "Trip to Mexico",
+        description: "Expenses for December trip to Mexico"
+        creator_id: 45,
+        users_id: [1, 65, 77, 89]
+        comments: [5, 7]
+      },
+      43: {
+        id: 43,
+        title: "Motorcycle purchase",
+        description: "Buying used motorcycle with helmet and jacket"
+        creator_id: 4,
+        users_id: [1, 4],
+        comments: []
+      },
+    },
+    comments: {
+      5: {
+        id: 5,
+        author_id: 1,
+        bill_id: 34
+        body: "I get paid on the 12th so expect my part then"
+      },
+      8: {
+        id: 8,
+        author_id: 1,
+        bill_id: 43
+        body: "Im going to settle the rest of the bill since its christmas :)"
+      },
+      12: {
+        id: 12,
+        author_id: 53,
+        bill_id: 20,
+        body: "Take your money and stop calling me",
+      },
+    },
+  },
+  ui: {
+    loading: false/true
+  },
+  errors: {
+    session: ["Incorrect username or password"],
+    bill_form: ["Title or body cannot be blank"],
+    comment_form: ["Body cannot be blank"]
+  },
+  session: {
+    currentUser:{
+      id: "1",
+      username: "John123"
+    }
+  }
+}
+
+
+
+#+END_EXAMPLE
