@@ -2,24 +2,21 @@
 
 {
   entities: {
-    users: {
-      1: {
-        id: 1,
-        username: "John123",
-        friends: [4, 6, 9, 34, 45],
-        bills: [20, 34, 43, 53, 76]
+    friends: {
+      5: {
+        id: 5,
+        username: "Leo T.",
+        bills: [34]
       },
       4: {
         id: 4,
         username: "Ijui",
-        friends: [1, 6, 45],
-        bills: [25, 34, 56],
+        bills: [14, 43],
       },
       45: {
         id: 45,
         username: "CashMoney",
-        friends: [1, 25, 46],
-        bills: [13, 14, 15, 16, 17]
+        bills: [8, 43]
       }
     },
     bills: {
@@ -28,7 +25,7 @@
         title: "Rent",
         description: "Rent for our apartment, John pays extra for parking",
         creator_id: 1,
-        users_id: [1, 4]
+        users_id: [1, 5]
         comments: [2, 6, 8]
       },
       14: {
@@ -36,7 +33,7 @@
         title: "Trip to Mexico",
         description: "Expenses for December trip to Mexico"
         creator_id: 45,
-        users_id: [1, 65, 77, 89]
+        users_id: [1, 4]
         comments: [5, 7]
       },
       43: {
@@ -44,7 +41,7 @@
         title: "Motorcycle purchase",
         description: "Buying used motorcycle with helmet and jacket"
         creator_id: 4,
-        users_id: [1, 4],
+        users_id: [8, 1],
         comments: []
       },
     },
@@ -63,8 +60,8 @@
       },
       12: {
         id: 12,
-        author_id: 53,
-        bill_id: 20,
+        author_id: 4,
+        bill_id: 43,
         body: "Take your money and stop calling me",
       },
     },
