@@ -15,10 +15,10 @@
 
 
 
-** =bills= 
+## =bills= 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-| =id= | integer | primary key, not null, unique, indexed|
+| `id` | integer | primary key, not null, unique, indexed|
 | =creator_id= | integer | foreign key, not null, indexed|
 | =user_id= | integer | foreign key, not null, unique, indexed|
 | =title= | string | not null|
@@ -29,21 +29,21 @@
 
 =creator_id= and =user_id= reference =users=
 
-** =comments= 
+## =comments= 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-| =id= | integer | primary key, not null |
+| `id` | integer | primary key, not null |
 | =author_id= | integer | foreign key, not null, indexed |
 | =bill_id= | integer | foreign key, not null, indexed |
 | =body= | string | not null |
 | =created_at= |datetime|not null|
 | =updated_at= |datetime|not null|
 
-=author_id= references =users= 
+* =author_id= references =users= 
 
-=bill_id= references =bills=
+* =bill_id= references =bills=
 
-** =friends=
+## =friends=
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
 | =id= | integer | primary key, not null|
