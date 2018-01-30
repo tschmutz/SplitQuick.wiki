@@ -1,4 +1,4 @@
-#+BEGIN_EXAMPLE 
+```
 
 {
   entities: {
@@ -85,6 +85,4 @@
   }
 }
 
-
-
-#+END_EXAMPLE
+```
