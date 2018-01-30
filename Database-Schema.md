@@ -1,6 +1,6 @@
-* *Database Schema*
+# Database Schema
 
-** =users=
+## `users`
 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
@@ -53,4 +53,5 @@
 | =created_at= |datetime|not null|
 | =updated_at= |datetime|not null|
 
-=friender_id= and =friendee_id= reference =users= 
++ [ 2 column unique ] 
++ `friender_id` and =friendee_id= reference =users= 
