@@ -12,15 +12,27 @@
 ### 4. Friending (2 days)
   * Allows users to friend other users
   * Shows a list of all of the users friends
+  * Adequate styling 
+  * Smooth bug free navigation 
+  * Adequate/appropriate seeds for demonstration
 
-### 5. Bills (2 days
+### 5. Bills (2 days)
   * Allows the creation of new bills 
   * Allows user to add friends to bill
   * Shows all of the users bills 
+  * Adequate styling 
+  * Smooth bug free navigation 
+  * Adequate/appropriate seeds for demonstration
 
-### 6. Transaction History (2 days
+### 6. Transaction History (2 days)
   * Shows all the users past bills 
+  * Adequate styling 
+  * Smooth bug free navigation 
+  * Adequate/appropriate seeds for demonstration
 
 ### 7. Comments (1 day)
   * Allows user to comment on bills 
   * Shows all user comments on each bill
+  * Adequate styling 
+  * Smooth bug free navigation 
+  * Adequate/appropriate seeds for demonstration
