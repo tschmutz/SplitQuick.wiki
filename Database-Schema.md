@@ -4,18 +4,18 @@
 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-| =id= |integer|primary key, not null, unique|
-| =username= |string|not null, unique, indexed|
-| =email= |string|not null, unique, indexed|
-| =password_token= |string|not null|
-| =session_token= |string|unique, indexed|
-| =created_at= |datetime|not null|
-| =updated_at= |datetime|not null|
+|`id` |integer|primary key, not null, unique|
+| `username` |string|not null, unique, indexed|
+| `email` |string|not null, unique, indexed|
+| `password_token` |string|not null|
+| `session_token` |string|unique, indexed|
+| `created_at` |datetime|not null|
+| `updated_at` |datetime|not null|
 
 
 
 
-## =bills= 
+## `bills` 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
 | `id` | integer | primary key, not null, unique, indexed|
@@ -27,31 +27,31 @@
 | =created_at= |datetime|not null|
 | =updated_at= |datetime|not null|
 
-=creator_id= and =user_id= reference =users=
+`creator_id` and `user_id` reference `users`
 
-## =comments= 
+## `comments`
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
 | `id` | integer | primary key, not null |
-| =author_id= | integer | foreign key, not null, indexed |
-| =bill_id= | integer | foreign key, not null, indexed |
-| =body= | string | not null |
-| =created_at= |datetime|not null|
-| =updated_at= |datetime|not null|
+| `author_id` | integer | foreign key, not null, indexed |
+| `bill_id` | integer | foreign key, not null, indexed |
+| `body` | string | not null |
+| `created_at` |datetime|not null|
+| `updated_at` |datetime|not null|
 
-* =author_id= references =users= 
+* `author_id` references `users`
 
-* =bill_id= references =bills=
+* `bill_id` references `bills`
 
-## =friends=
+## `friends`
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-| =id= | integer | primary key, not null|
-| =friender_id= | integer | foreign key, not null, indexed, unique|
-| =friendee_id= | integer | foreign key, not null, indexed, unique|
-| =status= | string | not null, active, pending or rejected |
-| =created_at= |datetime|not null|
-| =updated_at= |datetime|not null|
+| `id` | integer | primary key, not null|
+| `friender_id` | integer | foreign key, not null, indexed, unique|
+| `friendee_id` | integer | foreign key, not null, indexed, unique|
+| `status` | string | not null, active, pending or rejected |
+| `created_at` |datetime|not null|
+| `updated_at` |datetime|not null|
 
 + [ 2 column unique ] 
 + `friender_id` and =friendee_id= reference =users= 
