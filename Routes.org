@@ -21,9 +21,9 @@
  * =DELETE /api/bills/:id= Deletes a bill 
 
 *** =comments= 
- * =GET /api/comments= Returns the comments that match params
- * =POST /api/comments= Creates a new comment 
- * =DELETE /api/comments/:id= Deletes a specific comment
+ * =GET /api/bills/bill:id/comments= Returns the comments that match params
+ * =POST /api/bills/bill:id/comments= Creates a new comment 
+ * =DELETE /api/bills/bill:id/comments/:id= Deletes a specific comment
 
 *** =friends=
  * =GET /api/friends= Returns a list of friends
