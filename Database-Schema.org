@@ -21,7 +21,7 @@
 | =id= | integer | primary key, not null, unique, indexed|
 | =creator_id= | integer | foreign key, not null, indexed|
 | =user_id= | integer | foreign key, not null, unique, indexed|
-| =title= | string | not null, indexed|
+| =title= | string | not null|
 | =description= | string | |
 | =amount= | integer | not null |
 | =created_at= |datetime|not null|
@@ -47,8 +47,8 @@
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
 | =id= | integer | primary key, not null|
-| =friender_id= | integer | foreign key, not null, indexed|
-| =friendee_id= | integer | foreign key, not null, indexed|
+| =friender_id= | integer | foreign key, not null, indexed, unique|
+| =friendee_id= | integer | foreign key, not null, indexed, unique|
 | =status= | string | not null, active, pending or rejected |
 | =created_at= |datetime|not null|
 | =updated_at= |datetime|not null|
