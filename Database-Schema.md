@@ -19,15 +19,25 @@
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
 | `id` | integer | primary key, not null, unique, indexed|
-| =creator_id= | integer | foreign key, not null, indexed|
-| =user_id= | integer | foreign key, not null, unique, indexed|
-| =title= | string | not null|
-| =description= | string | |
-| =amount= | integer | not null |
-| =created_at= |datetime|not null|
-| =updated_at= |datetime|not null|
+| `creator_id` | integer | foreign key, not null, indexed|
+| `title` | string | not null|
+| `description` | string | |
+| `amount` | integer | not null |
+| `created_at` |datetime|not null|
+| `updated_at` |datetime|not null|
 
 `creator_id` and `user_id` reference `users`
+
+## `bill_part`
+|Column Name|Data Type |Details|
+|-----------|----------|-------|
+|`id`| integer | primary key, not null|
+| `bill_id`| integer | foreign key, not null|
+|`user_id` | integer | foreign key| not null|
+| `amount` | integer | not null|
+
+`user_id` reference `users` 
+`bill_id` reference `bills`
 
 ## `comments`
 |Column Name|Data Type |Details|
@@ -54,4 +64,4 @@
 | `updated_at` |datetime|not null|
 
 + [ 2 column unique ] 
-+ `friender_id` and =friendee_id= reference =users= 
++ `friender_id` and `friendee_id` reference `users`
