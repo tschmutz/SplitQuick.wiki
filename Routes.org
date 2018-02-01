@@ -37,7 +37,7 @@
  * =/login=
  * =/signup=
  * =/bills= List of current user bills 
- * =/users/:userId= User profile 
+ * =/dashboard= User profile 
  * =/bills/new= Create new bill
  * =/bills/:billId= Shows bill 
  * =/bills/:billId/edit= Edits bill
