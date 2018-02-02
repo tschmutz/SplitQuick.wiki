@@ -6,7 +6,7 @@
 ** API Endpoints
 
 *** =users=
- * =GET /api/users= Gets 
+ * =GET /api/users= Gets info about user (e.g. friends, balances)
  * =POST /api/users= Creates a new user 
 
 *** =session=
