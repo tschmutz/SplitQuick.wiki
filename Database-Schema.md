@@ -4,7 +4,7 @@
 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-|`id` |integer|primary key, not null, unique|
+|`id` |integer|primary key, not null|
 | `username` |string|not null, unique, indexed|
 | `email` |string|not null, unique, indexed|
 | `password_token` |string|not null|
@@ -18,7 +18,7 @@
 ## `bills` 
 |Column Name|Data Type |Details|
 |-----------|----------|-------|
-| `id` | integer | primary key, not null, unique, indexed|
+| `id` | integer | primary key, not null|
 | `creator_id` | integer | foreign key, not null, indexed|
 | `title` | string | not null|
 | `description` | string | |
@@ -35,6 +35,9 @@
 | `bill_id`| integer | foreign key, not null|
 |`user_id` | integer | foreign key, not null|
 | `amount` | float | not null| 
+| `created_at` |datetime|not null|
+| `updated_at` |datetime|not null|
+
 
 `user_id` reference `users` 
 `bill_id` reference `bills`
